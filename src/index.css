@@ -1,0 +1,120 @@
+@import "tailwindcss";
+:root {
+  /*
+  line-height: 1.5;
+  font-weight: 400;
+
+  color-scheme: light dark;
+  color: rgba(255, 255, 255, 0.87);
+  background-color: #242424;
+
+  font-synthesis: none;
+  text-rendering: optimizeLegibility;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale; */
+  font-family: Inter, system-ui, Avenir, Helvetica, Arial, sans-serif;
+  font-size: 14px;
+   line-height: 1.5;
+ --primary-color: #60A5FA;        /* base blue */
+--primary-hover-color: #3B82F6;  /* darker blue for hover */
+--secondary-color: #f0f2f5;      /* base light gray */
+--secondary-hover-color: #e2e6ea; /* slightly darker hover */
+  --text-color:#333333;
+
+  --tab-gray:#4c526c;
+  --list-item-gray:#777777;
+  --input-bg:#f0f2f5;
+  --text-gray:#4c526c;
+  --hover-text-gray:#e5e7eb;
+    --size: 40px;
+}
+.text-medium {
+  font-size:18px;
+  font-weight: bold;
+  color: #111418;
+}
+.text-large {
+  font-size:22px;
+  font-weight: bold;
+ color: #111418;
+}
+.tab {
+  color: var(--tab-gray);
+  cursor: pointer;
+  transition: color 0.2s ease;
+}
+
+.tab:hover {
+  color: #2874f0; /* blue on hover */
+}
+
+.tab.active {
+  color: #2874f0; /* blue when active */
+}
+
+
+/* Custom Scrollbar for .custom-scrollable */
+.custom-scrollable::-webkit-scrollbar {
+  width: 6px;  /* Scrollbar ki width */
+  height: 6px; /* Horizontal scrollbar ki height */
+}
+
+.custom-scrollable::-webkit-scrollbar-track {
+  background: transparent; /* Transparent background */
+}
+
+.custom-scrollable::-webkit-scrollbar-thumb {
+  background: rgb(175, 175, 175); /* Gray color for the scrollbar */
+  border-radius: 10px; /* Slightly rounded corners */
+}
+
+.custom-scrollable::-webkit-scrollbar-thumb:hover {
+  background: #888; /* Darker gray on hover */
+}
+
+.custom-scrollable::-webkit-scrollbar-corner {
+  background: transparent; /* Transparent corner */
+}
+
+.shadowHover{
+  transition: all 0.2s;
+}
+.shadowHover:hover{
+  box-shadow: 2px 3px 7px rgba(154, 154, 154, 0.677);
+}
+
+.shadow{
+  box-shadow: 2px 3px 7px rgba(154, 154, 154, 0.677);
+  transition: all 0.2s;
+}
+
+@keyframes shimmer {
+  0% {
+    transform: translateX(-100%);
+  }
+  100% {
+    transform: translateX(100%);
+  }
+}
+
+.animate-\[shimmer_1\.5s_infinite\] {
+  animation: shimmer 1.5s infinite linear;
+}
+
+
+/* Number input ke arrows hatane ke liye */
+input[type=number]::-webkit-outer-spin-button,
+input[type=number]::-webkit-inner-spin-button {
+  -webkit-appearance: none;
+  margin: 0;
+}
+
+input[type=number] {
+  -moz-appearance: textfield; /* Firefox ke liye */
+}
+
+@media print {
+  .Toastify__toast-container {
+    display: none !important;
+  }
+}
